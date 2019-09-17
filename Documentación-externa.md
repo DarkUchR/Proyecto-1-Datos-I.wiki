@@ -12,4 +12,26 @@ Se utilizaron dos estructuras de datos para la creación del proyecto; una lista
 
 **Descripción detallada de los algortimos utilizados**
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Problemas encontrados en forma de bugs de github**
