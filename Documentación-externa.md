@@ -8,6 +8,8 @@ Se tendrá que realizar un programa que integre una interfaz gráfica en la cual
 
 **Descripción de las estructuras de datos desarrolladas**
 
+Se utilizaron dos estructuras de datos para la creación del proyecto; una lista enlazadas en la cual se encuentran como datos las figuras de los circuitos, sus nodos serían las conexiones de entrada y salida de cada circuito, la lista utilizada es una propia de Java, la cual es . Además de mostrar crear una matriz que da como resultado la tabla de verdad del circuito; la matriz es creada desde cero, los cálculos generados a partir de cada figura son los que se muestran, su ancho y largo varían de la cantidad de figuras utilizadas y además de la cantidad de entradas utilizadas.
+
 **Descripción detallada de los algortimos utilizados**
 
 **Problemas encontrados en forma de bugs de github**
