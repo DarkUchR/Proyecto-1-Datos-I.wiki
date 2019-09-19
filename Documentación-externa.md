@@ -14,28 +14,3 @@ Se utilizaron dos estructuras de datos para la creación del proyecto; una lista
 
 La solución completa está diseñada con la librería JavaFx, de la cual se toman las ventanas, los label, botones, lineas y de más, que representan la parte gráfica de nuestra aplicacion, además se utiliza un file chooser para escoger desde nuestro directorio de elementos las imagenes que representan cada compuerta lógica.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-**Problemas encontrados en forma de bugs de github**
