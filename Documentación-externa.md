@@ -36,4 +36,6 @@ La solución completa está diseñada con la librería JavaFx, de la cual se tom
 
 
 
+
+
 **Problemas encontrados en forma de bugs de github**
