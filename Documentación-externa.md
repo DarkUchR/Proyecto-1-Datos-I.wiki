@@ -4,7 +4,7 @@ Se tendrá que realizar un programa que integre una interfaz gráfica en la cual
 
 **[Planificación y administración del proyecto](https://github.com/DarkUchR/Proyecto-1-Datos-I/projects/1)**
 
-[Diagrama Clases](https://drive.google.com/drive/u/0/my-drive)
+[Diagrama Clases](file:///C:/Users/Pablo/Documents/Proyecto-I-Datos-I/Diagrama%20de%20clases.PNG)
 
 **Descripción de las estructuras de datos desarrolladas**
 
