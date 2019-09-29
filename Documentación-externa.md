@@ -18,4 +18,4 @@ La solución completa está diseñada con la librería JavaFx, de la cual se tom
 
 **Plan de iteraciones, historias de usuario acomodadas por criticalidad**
 
-![https://docs.google.com/document/d/1ZvFchPn99jPiCDqzHRPWz5RW-7J0FAbuXC4Jawlqm-E/edit](Historias de usuario acomodadas por criticalidad)
+![Historias de usuario por criticalidad](https://docs.google.com/document/d/1ZvFchPn99jPiCDqzHRPWz5RW-7J0FAbuXC4Jawlqm-E/edit)
