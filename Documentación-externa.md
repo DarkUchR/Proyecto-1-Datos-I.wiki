@@ -14,5 +14,8 @@ Se utilizaron dos estructuras de datos para la creación del proyecto; una lista
 
 **Descripción detallada de los algortimos utilizados**
 
-La solución completa está diseñada con la librería JavaFx, de la cual se toman las ventanas, los label, botones, lineas y de más, que representan la parte gráfica de nuestra aplicacion, además se utiliza un file chooser para escoger desde nuestro directorio de elementos las imagenes que representan cada compuerta lógica. Para el drag and drop se utilizan varios actionevent y mouseevent, los cuales nos ayudan a mover las imagenes
+La solución completa está diseñada con la librería JavaFx, de la cual se toman las ventanas, el pane, botones, lineas y de más, que representan la parte gráfica de nuestra aplicacion, además se utiliza un file chooser para escoger desde nuestro directorio de elementos las imagenes que representan cada compuerta lógica. Para el drag and drop se utilizan varios actionevent y mouseevent, los cuales nos ayudan a mover las imagenes.
 
+**Plan de iteraciones, historias de usuario acomodadas por criticalidad**
+
+![https://docs.google.com/document/d/1ZvFchPn99jPiCDqzHRPWz5RW-7J0FAbuXC4Jawlqm-E/edit](Historias de usuario acomodadas por criticalidad)
